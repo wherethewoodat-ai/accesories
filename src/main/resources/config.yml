@@ -1,0 +1,2 @@
+# Drop accessories on death (ignored when keepInventory is on)
+drop-on-death: true

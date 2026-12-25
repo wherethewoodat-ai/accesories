@@ -1,0 +1,12 @@
+name: Accessories
+version: 1.0.0
+main: me.example.accessories.AccessoriesPlugin
+api-version: '1.21.4'
+commands:
+  accessories:
+    description: Open your accessory menu
+    aliases: [acc]
+    usage: "/accessories [give|tag] <ring|cape|necklace|bracelet> [player]"
+permissions:
+  accessories.admin:
+    default: op
